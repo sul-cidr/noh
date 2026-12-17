@@ -10,24 +10,39 @@ const isInViewport = (elem, { top, height } = elem.getBoundingClientRect()) =>
 const isAboveViewport = (elem, { top } = elem.getBoundingClientRect()) =>
   top <= window.innerHeight;
 
-const highlightLinkById = id => {
+const highlightLinkById = (id) => {
   document
     .querySelectorAll(`.anchor-menu__element a.current`)
-    .forEach(link => link.classList.remove("current"));
+    .forEach((link) => link.classList.remove("current"));
   document
     .querySelector(`.anchor-menu__element a[href="#${id}"]`)
     .classList.add("current");
+  openGroupOf(id);
+};
+
+// In collapsible menus, keep the group holding the current section open
+// and collapse the others, so the menu stays short.
+let currentGroup = null;
+const openGroupOf = (id) => {
+  const link = document.querySelector(`.anchor-menu__element a[href="#${id}"]`);
+  const group = link && link.closest(".anchor-menu__group");
+  if (group === currentGroup) return;
+  document.querySelectorAll(".anchor-menu__group[open]").forEach((details) => {
+    if (details !== group) details.open = false;
+  });
+  if (group) group.open = true;
+  currentGroup = group;
 };
 
 let skipnext = false;
 
-const observer = new IntersectionObserver(entries => {
+const observer = new IntersectionObserver((entries) => {
   if (skipnext) {
     skipnext = false;
     return;
   }
   entries.forEach((/* entry */) => {
-    const found = sections.some(section => {
+    const found = sections.some((section) => {
       if (isInViewport(section)) {
         highlightLinkById(section.getAttribute("id"));
         return true;
@@ -36,7 +51,7 @@ const observer = new IntersectionObserver(entries => {
     });
     if (!found) {
       // highlight the closest one off the top of the screen
-      sections.every(section => {
+      sections.every((section) => {
         if (isAboveViewport(section)) {
           highlightLinkById(section.getAttribute("id"));
           return true;
@@ -55,4 +70,4 @@ window.addEventListener(
   },
   false
 );
-sections.forEach(section => observer.observe(section));
+sections.forEach((section) => observer.observe(section));

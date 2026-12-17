@@ -46,3 +46,34 @@
     }
   }
 }
+
+// Collapsible group (e.g. a play title with its roles underneath).
+.anchor-menu__group {
+  > summary {
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    // Toggle arrow after the title link; clicking it opens/closes the group,
+    // clicking the title link itself jumps to the section.
+    &::after {
+      color: $green;
+      content: "▸";
+      display: inline-block;
+      font-size: 0.75em;
+      padding: 0 0.375rem;
+      transition: transform 200ms ease;
+    }
+  }
+
+  &[open] > summary::after {
+    transform: rotate(90deg);
+  }
+
+  > .anchor-menu {
+    padding-bottom: 0;
+  }
+}
