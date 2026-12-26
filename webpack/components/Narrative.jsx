@@ -20,8 +20,11 @@ class Narrative extends Component {
   }
 
   narrativeOnClick(event) {
-    if (event.target.tagName === "TIME") {
-      this.props.updateStartTime(getTime(event.target));
+    // A time link may wrap other markup (e.g. <time><em>term</em></time>), so
+    // the click target can be a child of the <time> element.
+    const timeElement = event.target.closest && event.target.closest("time");
+    if (timeElement) {
+      this.props.updateStartTime(getTime(timeElement));
     } else if (["H1", "H2", "H3", "H4", "H5"].includes(event.target.tagName)) {
       event.target.classList.toggle("collapsible-closed");
     }
@@ -36,7 +39,7 @@ class Narrative extends Component {
     }
     return (
       <div
-        onClick={event => this.narrativeOnClick(event)}
+        onClick={(event) => this.narrativeOnClick(event)}
         role="presentation"
         onKeyPress={null}
         className="narrative"
@@ -57,8 +60,8 @@ Narrative.defaultProps = {
   updateStartTime: null
 };
 
-const mapDispatchToProps = dispatch => ({
-  updateStartTime: time =>
+const mapDispatchToProps = (dispatch) => ({
+  updateStartTime: (time) =>
     dispatch(setCurrentTime({ time, origin: "Narrative" }))
 });
 

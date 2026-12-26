@@ -172,7 +172,7 @@ permalink: /credits/
       <h4>Takasago</h4>
       <p>
         (with special kogaki variation named <em>kaikō</em>,
-        <em>nagashiyatsugashira</em>, <em>shichigosan no deha</em>, and
+        <em>nagashi yatsugashira</em>, <em>shichigosan no deha</em>, and
         <em>watamashi</em>)
       </p>
       <p>
