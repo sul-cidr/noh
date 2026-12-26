@@ -1,5 +1,5 @@
 ---
-title: Furyū Mondō
+title: Furyū mondō
 play: Okina
 layout: section
 ---

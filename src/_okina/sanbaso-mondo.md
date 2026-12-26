@@ -1,5 +1,5 @@
 ---
-title: Sanbasō Mondō
+title: Sanbasō mondō
 play: Okina
 layout: section
 ---

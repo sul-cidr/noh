@@ -153,9 +153,9 @@ permalink: /credits/
       <h4>Matsu Take Furyū (Furyū part)</h4>
       <p>
         Furyūsenzai: <strong>SHIGEYAMA Shime</strong> (Ōkura School)<br />
-        Matsunosei (the spirit of pine tree):
+        Matsu no sei (the spirit of pine tree):
         <strong>SHIGEYAMA Shigeru</strong> (Ōkura School)<br />
-        Takanosei (the spirit of bamboo tree):
+        Take no sei (the spirit of bamboo tree):
         <strong>SHIGEYAMA Motohiko</strong> (Ōkura School) <br />
 
         Jiutai: (Ōkura School, from right)<br />
@@ -172,7 +172,7 @@ permalink: /credits/
       <h4>Takasago</h4>
       <p>
         (with special kogaki variation named <em>kaikō</em>,
-        <em>nagashiyatsugashira</em>, <em>shichigosannodeha</em>, and
+        <em>nagashiyatsugashira</em>, <em>shichigosan no deha</em>, and
         <em>watamashi</em>)
       </p>
       <p>

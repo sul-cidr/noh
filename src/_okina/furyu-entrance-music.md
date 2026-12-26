@@ -1,5 +1,5 @@
 ---
-title: Furyū Issei Music
+title: Furyū issei Music
 play: Okina
 layout: section
 ---

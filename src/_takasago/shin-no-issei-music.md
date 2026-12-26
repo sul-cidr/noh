@@ -1,5 +1,5 @@
 ---
-title: Shin no Issei Music
+title: Shin no issei Music
 play: Takasago
 layout: section
 ---

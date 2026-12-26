@@ -65,11 +65,11 @@ third-level-menu-active: nohkan
           The pattern often functions as an opening of a
           <em>shōdan</em>, as seen in
 
-          <a href="/catalog-of-shodan/issei-music"><em>Issei</em> </a>
+          <a href="/catalog-of-shodan/issei-music"><em>issei</em> </a>
 
           and
 
-          <a href="/catalog-of-shodan/shidai-music"><em>Shidai</em> </a>
+          <a href="/catalog-of-shodan/shidai-music"><em>shidai</em> </a>
 
           music.
         </p>
@@ -154,10 +154,10 @@ third-level-menu-active: nohkan
         <p>
           The following examples illustrate the distinct expressive inflection
           given to basic patterns in different contexts. The
-          <em>Naka no takane</em>, <em>Takane mi kusari</em>, and
+          <em>naka no takane</em>, <em>takane mi kusari</em>, and
           <em>Tome no te</em> patterns are first heard in their ‘generic’ form,
-          and then performed in <em>Kuse</em> of <em>Kokaji</em>, involving a
-          male deity, and in <em>Kuse</em> of <em>Hashitomi</em>, showcasing a
+          and then performed in <em>kuse</em> of <em>Kokaji</em>, involving a
+          male deity, and in <em>kuse</em> of <em>Hashitomi</em>, showcasing a
           young maiden. The stronger attack and faster speed of the former,
           fitting in the context of a divine being, contrasts in the latter with
           a softer attack and slower speed appropriate for a maiden.

@@ -1,5 +1,5 @@
 ---
-title: Furyū Noriji 2
+title: Furyū noriji 2
 play: Okina
 layout: section
 ---

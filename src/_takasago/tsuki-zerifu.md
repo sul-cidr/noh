@@ -1,5 +1,5 @@
 ---
-title: Tsuki-zerifu
+title: Tsukizerifu
 play: Takasago
 layout: section
 ---

@@ -130,9 +130,9 @@ permalink: /plays/
         He was aiming for a different kind of sophisticated effect, if we are to
         judge from his use of a third poem taken from Genji. This poem appears
         in the play at the most conspicuous place possible, right after the
-        shite’s jonomai at the play’s climax. Or, to be more precise, we should
-        say that the poem sandwiches the dance, because the first line of it
-        (altered in an interesting way) comes before the dance and then, once
+        shite’s jo no mai at the play’s climax. Or, to be more precise, we
+        should say that the poem sandwiches the dance, because the first line of
+        it (altered in an interesting way) comes before the dance and then, once
         the dance is finished, the full poem is sung. In Genji, too, the poem in
         question comes at a crucial place; there, it serves as the pivot from
         simple curiosity to a fatal romantic encounter. The poem reads:
@@ -313,11 +313,11 @@ permalink: /plays/
         those same guidelines: the use of familiar poems from old classics is
         itself something Zeami recommended, and the focus on dance, with the
         fully orthodox
-        <a href="/catalog-of-shodan/jonomai/"><em>jonomai</em></a>
+        <a href="/catalog-of-shodan/jonomai/"><em>jo no mai</em></a>
         of the final act sandwiched between lines from the central poem in the
         play is a common feature of many of the classic plays in the repertory.
         (And although the professional actors and playwrights of the fifteenth
-        century cannot be directly credited with the <em>jonomai</em>, they do
+        century cannot be directly credited with the <em>jo no mai</em>, they do
         seem to have deployed its ancestor, the <em>tennyo no mai</em> as early
         as the 1420s.)
       </p>

@@ -1,5 +1,5 @@
 ---
-title: Shin no Issei Chant
+title: Shin no issei Chant
 play: Takasago
 layout: section
 ---

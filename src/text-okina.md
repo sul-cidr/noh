@@ -429,7 +429,7 @@ permalink: /text-okina/
             </td>
           </tr>
           <tr class="content-table__row--header">
-            <td class="content-table__column">Furyū-Senzai enters: nanori</td>
+            <td class="content-table__column">Furyū-Senzai enters: Nanori</td>
             <td class="content-table__column"></td>
           </tr>
           <tr class="content-table__row">
@@ -471,7 +471,7 @@ permalink: /text-okina/
             </td>
           </tr>
           <tr class="content-table__row--header">
-            <td class="content-table__column">Furyū enters: issei chant</td>
+            <td class="content-table__column">Furyū enters: Issei Chant</td>
             <td class="content-table__column"></td>
           </tr>
           <tr class="content-table__row">
@@ -720,7 +720,7 @@ permalink: /text-okina/
         <table class="content-table--libretto">
           <tr class="content-table__row--header">
             <td id="kyogen-performs" class="content-table__column">
-              kyōgen performs: momidashi
+              kyōgen performs: Momidashi
             </td>
             <td class="content-table__column"></td>
           </tr>
@@ -740,7 +740,7 @@ permalink: /text-okina/
           </tr>
           <tr class="content-table__row--header">
             <td id="encounter-act2" class="content-table__column">
-              encounter: mondō
+              encounter: Mondō
             </td>
             <td class="content-table__column"></td>
           </tr>

@@ -32,7 +32,7 @@ second-level-menu-active: movement
     <p>
       While a dancer can perform this movement independently, it is usually
       performed by the shite as he sings a one- or two-line solo in the upper
-      range, at the beginning of the third part of the <em>Kuse</em>. This solo
+      range, at the beginning of the third part of the <em>kuse</em>. This solo
       is also called <em>ageha</em>.
     </p>
   </div>

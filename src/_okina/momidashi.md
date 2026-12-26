@@ -1,5 +1,5 @@
 ---
-title: Sanbasō Momidashi
+title: Sanbasō momidashi
 play: Okina
 layout: section
 ---

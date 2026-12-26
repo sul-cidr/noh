@@ -30,7 +30,7 @@ second-level-menu-active: catalog-shodan
       several types of characters, including dragon gods, goblins, or a deity
       appearing in Kokaji. Like all instrumental dances it has three layers: the
       dance, the nohkan, and the percussion instruments. The
-      <em>Maibataraki</em> always includes taiko. The nohkan provides a cyclical
+      <em>maibataraki</em> always includes taiko. The nohkan provides a cyclical
       melodic background, and through its recurring patterns it articulates the
       dance’s three parts: <em>kakari</em>, <em>ji</em>, and <em>dan</em>. The
       leading percussion instrument, the taiko uses its distinguishable
@@ -58,10 +58,10 @@ second-level-menu-active: catalog-shodan
       b, and c, in the video, each one lasting one <em>honji</em>. They have a
       clear melodic quality that contrasts with the opening rhythmic patterns.
       The sequence can be interrupted after any of the three segments to move on
-      to the closing <em>dan</em> section. In this recording, the <em>Ji</em> is
+      to the closing <em>dan</em> section. In this recording, the <em>ji</em> is
       played twice, but the second time, segment 'c' is dropped as the ensemble
       starts the closing section after the segment 'b.' The duration of the
-      <em>Ji</em> coincides with the taiko’s first cycle of patterns, clearly
+      <em>ji</em> coincides with the taiko’s first cycle of patterns, clearly
       perceptible with its opening and closing <em>kashira</em> pattern.
     </p>
 
@@ -81,7 +81,7 @@ second-level-menu-active: catalog-shodan
 
     <p>
       To help appreciate the complexity between the <em>hayashi's</em> four
-      parts, the <em>Maibataraki</em> is presented at three different speeds:
+      parts, the <em>maibataraki</em> is presented at three different speeds:
       the original, at 75%, and at 50% of the original speed.
     </p>
 

@@ -1,5 +1,5 @@
 ---
-title: jonomai
+title: Jo no mai
 play: Hashitomi
 layout: section
 ---

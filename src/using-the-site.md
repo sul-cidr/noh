@@ -47,7 +47,7 @@ permalink: /using-the-site/
       <h3>Citing interactive content</h3>
       <p>
         Fujita Takanori, Jarosław Kapuściński, François Rose. 2019.
-        &ldquo;Hashitomi: Jonomai.&rdquo; In <i>Noh as Intermedia</i>.
+        &ldquo;Hashitomi: Jo no mai.&rdquo; In <i>Noh as Intermedia</i>.
         <a href="https://noh.stanford.edu/hashitomi/jonomai/"
           >https://noh.stanford.edu/hashitomi/jonomai/</a
         >

@@ -67,7 +67,7 @@ third-level-menu-active: otsuzumi
           help set the mood, they are also an important communication tool,
           helping the musicians coordinate acceleration and slow-down. The
           example below is a shorter version of <em>ashirai</em>, played
-          expressively for the play Aoi no ue. It illustrates how the two
+          expressively for the play Aoi no Ue. It illustrates how the two
           percussionists use <em>kakegoe</em> to manage changes of tempo. In the
           video, the ōtsuzumi and kotsuzumi alternate their calls with drumming
           strokes. Because the ōtsuzumi player initiates patterns, he has a
@@ -95,7 +95,7 @@ third-level-menu-active: otsuzumi
         </p>
 
         <p id="Settings">
-          For comparison, an <em>Ashirai</em> sequence of four eight-beat
+          For comparison, an <em>ashirai</em> sequence of four eight-beat
           measures is performed in a strict and flexible setting.
         </p>
 
@@ -280,8 +280,8 @@ third-level-menu-active: otsuzumi
           <em>Uchikiri</em> pattern is often used as a bridge to reestablish a
           strict rhythmic setting after a flexible module (<em>shōdan</em>) or
           after a very slow, strict one. It often leads to <em>shōdan</em> with
-          a strict rhythmic setting such as <em>Ageuta</em>, <em>Kuse</em>, or
-          <em>Sageuta</em>. It is easily recognizable by the ōtsuzumi player’s
+          a strict rhythmic setting such as <em>ageuta</em>, <em>kuse</em>, or
+          <em>sageuta</em>. It is easily recognizable by the ōtsuzumi player’s
           <em>kakegoe</em> <em>"ha hon yo"</em>. In this video, the excerpt is
           extended to include the first beat of the following phrase.
         </p>
@@ -290,11 +290,11 @@ third-level-menu-active: otsuzumi
         %}
         <h5 id="Entrance">Entrance and Dance music</h5>
         <p>
-          When performing dances, <em>Noriji</em>, and some entrance music, the
+          When performing dances, <em>noriji</em>, and some entrance music, the
           musicians maintain complementarity between the two hand drums despite
           the fact that they perform patterns of different length. This is
           demonstrated in the following excerpts from the dance
-          <em>Jonomai</em>. In this example the kotsuzumi’s
+          <em>jo no mai</em>. In this example the kotsuzumi’s
           <em>nagaji</em> pattern is spread over sixteen-beats against the
           ōtsuzumi's <em>ji</em> pattern that lasts eight-beat.
         </p>

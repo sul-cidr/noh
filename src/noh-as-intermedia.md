@@ -84,7 +84,7 @@ permalink: /noh-as-intermedia/
           <a href="/kokaji/sashi/" target="_blank"
             ><em>sashi</em> of <em>Kokaji</em>)</a
           >. Longer and more complex <em>shōdan</em> may consist of more than
-          one ‘breath.’ The principal sections of a <em>jonomai</em> dance
+          one ‘breath.’ The principal sections of a <em>jo no mai</em> dance
           called <em>dan</em>, hold within them a special moment of significant
           deceleration called
 
@@ -128,7 +128,7 @@ permalink: /noh-as-intermedia/
         <p>
           The most important synchronization signals for the shite are the
           patterns of ōtsuzumi. To illustrate, at several points in the
-          <em>Jonomai</em>, the <em>uchi-hanashi</em> pattern of the ōtsuzumi
+          <em>jo no mai</em>, the <em>uchi-hanashi</em> pattern of the ōtsuzumi
           serves as a signal to continue with the next sequence of movements.
           The pattern consists of a silent “tsu” on beat 8, “chon” on beat 1,
           and a particularly characteristic extended kakegoe “yo” from the
@@ -220,7 +220,7 @@ permalink: /noh-as-intermedia/
 
           it does not mean that the chant or nohkan will do the same. The
 
-          <a href="/hashitomi/jonomai/" target="_blank"><em>jonomai</em></a>
+          <a href="/hashitomi/jonomai/" target="_blank"><em>jo no mai</em></a>
 
           or
 
@@ -231,7 +231,7 @@ permalink: /noh-as-intermedia/
           dances with all instruments rhythmically aligning are rare and serve
           as a climax. But even there, the dance is only loosely synchronized
           with the musical beat. For instance, when the musicians reach the
-          <em>oroshi</em> in the <em>Jonomai</em>, the dancer will end up
+          <em>oroshi</em> in the <em>jo no mai</em>, the dancer will end up
           stopping entirely, although there is no strict beat when that needs to
           happen. This is because the flow of energy that underlies the movement
           of bodies on stage is equally fluid. Even angular or sudden gestures
@@ -281,7 +281,7 @@ permalink: /noh-as-intermedia/
           movement is graceful and slow. Since the waki has spoken of performing
           a mass for flowers it is equally possible that the main character is a
           spirit of a flower or a village woman. The text, sung by the shite in
-          the <em>Rongi</em> gives the name "Yūgao," but because this is a
+          the <em>rongi</em> gives the name "Yūgao," but because this is a
           common flower name the identity remains ambiguous. As the play
           progresses, the flower's name becomes a woman’s nickname. In the
           ai-kyōgen as in the following <em>shōdan</em>, the name is associated
@@ -359,7 +359,7 @@ permalink: /noh-as-intermedia/
         </p>
         <p>
           As an example, Act Two of <em>Hashitomi</em> includes a section called
-          <em>Jonomai</em>, an instrumental dance without text or singing. The
+          <em>jo no mai</em>, an instrumental dance without text or singing. The
           exact same dance is also performed in other plays, including Izutsu,
           Nonomiya and Eguchi featuring women who are older and have different
           life experiences. The style of performance differs between them
@@ -371,13 +371,13 @@ permalink: /noh-as-intermedia/
           Another example of <em>kurai</em> is in the way musicians and dancers
           perform the same patterns in different contexts. The main section of
           the
-          <a href="/hashitomi/jonomai/" target="_blank"><em>Jonomai</em></a>
+          <a href="/hashitomi/jonomai/" target="_blank"><em>jo no mai</em></a>
           dance is among others accompanied by the nohkan playing a fixed
           sequence of melodic patterns. The same patterns, however, are used in
           the
 
           <a href="/kokaji/maibataraki/" target="_blank"
-            ><em>Maibataraki</em></a
+            ><em>maibataraki</em></a
           >
 
           dance in the second act of <em>Kokaji</em>, featuring a lively god as
@@ -393,14 +393,14 @@ permalink: /noh-as-intermedia/
             href="#0"
             class="link__popout-window"
             onclick="window.open('/popout/hashitomi/#t=01:04:21,01:07:46&autoplay&autoclose', 'new', 'width=640,height=360');return false;"
-            >in <em>Jonomai</em></a
+            >in <em>jo no mai</em></a
           >, and from measure 3 to 8
           <a
             id="jono1"
             href="#0"
             class="link__popout-window"
             onclick="window.open('/popout/kokaji/#t=00:53:29,00:53:51&autoplay&autoclose', 'new', 'width=640,height=360');return false;"
-            >in <em>Maibataraki</em></a
+            >in <em>maibataraki</em></a
           >. The two dances are different in tempo, size of steps, and dynamics
           that appropriately evoke each protagonist’s character and life
           circumstances.
@@ -426,7 +426,7 @@ permalink: /noh-as-intermedia/
           <em>Kurai</em> combines media layers that would otherwise be
           "incongruent". The importance of the intermedia congruency is
           beautifully described by the actor, UDAKA Tatsushige who said: “If
-          there is no nohkan playing in a <em>Kuse</em>, it is as if the peaks
+          there is no nohkan playing in a <em>kuse</em>, it is as if the peaks
           of the mountains were lost”.
         </p>
 

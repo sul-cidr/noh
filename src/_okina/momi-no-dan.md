@@ -1,5 +1,5 @@
 ---
-title: Sanbasō Mominodan
+title: Sanbasō momi no dan
 play: Okina
 layout: section
 ---

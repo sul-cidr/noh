@@ -18,7 +18,7 @@ second-level-menu-active: movement
     <p>
       While several mimetic patterns are clear, others are more subtle, yet just
       as important. This is the case for head motion. It can occur anytime, but
-      in certain sections, such as in the sitting <em>Kuse</em> (called
+      in certain sections, such as in the sitting <em>kuse</em> (called
       <em>Iguse</em>), it is one of only a few motions, which increases its
       importance.
     </p>

@@ -207,7 +207,7 @@ permalink: /text-takasago/
             </td>
           </tr>
           <tr class="content-table__row--header">
-            <td class="content-table__column">Waki Enters: Tsuki-zerifu</td>
+            <td class="content-table__column">Waki Enters: Tsukizerifu</td>
             <td class="content-table__column"></td>
           </tr>
           <tr class="content-table__row">
@@ -241,7 +241,7 @@ permalink: /text-takasago/
           </tr>
           <tr class="content-table__row--header">
             <td id="shite-enters" class="content-table__column">
-              Shite Enters: Shin no Issei Chant
+              Shite Enters: Shin no issei Chant
             </td>
             <td class="content-table__column"></td>
           </tr>
@@ -500,7 +500,7 @@ permalink: /text-takasago/
             </td>
           </tr>
           <tr class="content-table__row--header">
-            <td class="content-table__column">Dialogue: Mondō Kakeai</td>
+            <td class="content-table__column">Dialogue: Mondō kakeai</td>
             <td class="content-table__column"></td>
           </tr>
           <tr class="content-table__row">
@@ -1052,7 +1052,7 @@ permalink: /text-takasago/
                 >Geni na nishiō matsugae no<br />
                 Geni na nishiō matsugae no<br />
                 Oiki no mukashi arawashite<br />
-                Sono na wo Nanori tamaeya</em
+                Sono na wo nanori tamaeya</em
               >
             </td>
             <td class="content-table__column">

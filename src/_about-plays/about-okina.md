@@ -185,7 +185,7 @@ permalink: /about-okina/
         </tr>
         <tr class="content-table__row">
           <td class="content-table__column">
-            Second Purification Dance (<em>Mominodan</em>)
+            Second Purification Dance (<em>Momi no dan</em>)
           </td>
         </tr>
         <tr class="content-table__row">
@@ -195,7 +195,7 @@ permalink: /about-okina/
         </tr>
         <tr class="content-table__row">
           <td class="content-table__column">
-            Black Okina’s Dance (<em>Suzunodan</em>)
+            Black Okina’s Dance (<em>Suzu no dan</em>)
           </td>
         </tr>
       </table>
