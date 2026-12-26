@@ -85,7 +85,7 @@ fourth-level-menu-active: sound
           pattern, <em>kashira</em>, close the chant module and signal the
           imminent beginning of the <em>maibataraki</em>, whose principal
           rhythmic sequence starts with the Head pattern,
-          <em>tsuke gashira</em> (third line). The last <em>uchikomi</em> and
+          <em>tsukegashira</em> (third line). The last <em>uchikomi</em> and
           <em>kashira</em> patterns (fifth and sixth lines) form the dance’s
           Closing section.
         </p>

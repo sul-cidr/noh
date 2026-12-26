@@ -21,7 +21,7 @@ third-level-menu-active: taiko
           Head patterns start and end a rhythmic cycle. Rhythmically, they use a
           mix of short and long durations to create a freer and irregular
           structure. We find in this category the <em>kashira</em> and
-          <em>tsuke gashira</em> patterns, among others.
+          <em>tsukegashira</em> patterns, among others.
         </p>
 
         <div class="tabs-container">
@@ -37,7 +37,7 @@ third-level-menu-active: taiko
                 src="https://d3msn78fivoryj.cloudfront.net/Academic_sl/Taiko-Kashira.mp4"
                 %}
               </section>
-              <section id="tab-2" title="Tsuke gashira">
+              <section id="tab-2" title="Tsukegashira">
                 {% include video-no-background.html
                 src="https://d3msn78fivoryj.cloudfront.net/Academic_sl/Taiko-Tsuke_gashira.mp4"
                 %}
