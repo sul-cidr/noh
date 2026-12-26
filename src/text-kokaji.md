@@ -52,10 +52,10 @@ permalink: /text-kokaji/
               <h5>Wakizure:</h5>
               <em>
                 Somo somo kore wa <br />
-                Ichijō-no-In ni tsukae-tatematsuru. <br />
-                Tachibana-no-Michinari to wa waga koto nari. <br />
+                Ichijō no In ni tsukae-tatematsuru. <br />
+                Tachibana no Michinari to wa waga koto nari. <br />
                 Sate mo mikado konya kidoku no go-reimu, mashimashite. <br />
-                Sanjō-no-Kokaji Munechika ni. <br />
+                Sanjō no Kokaji Munechika ni. <br />
                 Mi-tsurugi wo utaserarubeshi to no <br />
                 senji tadaima narikudarite sōrō hodo ni. <br />
                 Kono yoshi wo Munechika ni mōshi-tsukebaya to zonji sōrō.</em
@@ -947,7 +947,7 @@ permalink: /text-kokaji/
                 shi-hō ni honzon no kake tatematsuri<br />
                 heihaku wo sasage, ōgi negawakuwa<br />
                 Nin-nō rokuju-roku dai,<br />
-                Ichijo-no-In no gyo-o ni<br />
+                Ichijo no In no gyo-o ni<br />
                 sono shoku no homare wo kō-muru koto<br />
                 kore watakushi no chikara ni arazu.<br />
                 Izanagi Izanami no Mikoto<br />
@@ -1217,7 +1217,7 @@ permalink: /text-kokaji/
               <em>
                 Uchi-tatemōsu mitsurugi no<br />
                 yaiba wa kumo wo midashitareba<br />
-                Ama-no-mura-kumo tomo kore nare ya.</em
+                Ama no mura-kumo tomo kore nare ya.</em
               >
             </td>
             <td class="content-table__column">

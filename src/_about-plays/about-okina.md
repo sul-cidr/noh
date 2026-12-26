@@ -34,8 +34,8 @@ permalink: /about-okina/
       <p>
         Its original name was <em>Shiki Sanban</em> (Three-Part Ritual),
         signifying a ceremony composed of three elder figures. In its earliest
-        form, these were Chichi-no-jō (the Father Elder), Okina (the Elder), and
-        Sanbasō. However, by the early Muromachi period, Chichi-no-jō was
+        form, these were Chichi no jō (the Father Elder), Okina (the Elder), and
+        Sanbasō. However, by the early Muromachi period, Chichi no jō was
         omitted from standard performances, except in special Shintō rituals,
         leaving a duo of Okina and Sanbasō. The name <em>Shiki Sanban</em> was
         nevertheless retained. Since Zeami’s time, the role of Okina has been
@@ -175,12 +175,12 @@ permalink: /about-okina/
         </tr>
         <tr class="content-table__row">
           <td class="content-table__column">
-            First Purification Dance (<em>Senzai-no-mai</em>)
+            First Purification Dance (<em>Senzai no mai</em>)
           </td>
         </tr>
         <tr class="content-table__row">
           <td class="content-table__column">
-            White Okina’s Prayer and Dance (<em>Okina-no-mai</em>)
+            White Okina’s Prayer and Dance (<em>Okina no mai</em>)
           </td>
         </tr>
         <tr class="content-table__row">
@@ -208,9 +208,9 @@ permalink: /about-okina/
         name and was simply called “the purifier” (<em>tsuyuharai</em>). It is
         likely that originally a single purification dance was performed for the
         entire
-        <em>Shiki Sanban</em>, including Chichi-no-jō. The later placement of a
+        <em>Shiki Sanban</em>, including Chichi no jō. The later placement of a
         purification dance before each elder, both white and black, is a
-        subsequent development. It is also suggestive that Chichi-no-jō, who was
+        subsequent development. It is also suggestive that Chichi no jō, who was
         dropped from standard <em>Okina</em> performances in Zeami’s era, was
         not preceded by a purifier. One might say this structure was developed
         to further elevate the divine status of the white and black elders.
@@ -256,12 +256,12 @@ permalink: /about-okina/
       </h3>
       <p>
         To state the conclusion first, it is highly probable that Okina,
-        Sanbasō, and even Chichi-no-jō (who is absent from standard modern
+        Sanbasō, and even Chichi no jō (who is absent from standard modern
         productions) were once all “narrating elders.” Evidence for this can be
         inferred from the masks themselves. Unlike Noh masks, which are carved
-        from a single piece of wood, the masks of Okina, Sanbasō, and
-        Chichi-no-jō are all crafted in the <em>kiriago</em> (split jaw) form,
-        where the lower jaw is detached and reconnected with cords. In terms of
+        from a single piece of wood, the masks of Okina, Sanbasō, and Chichi no
+        jō are all crafted in the <em>kiriago</em> (split jaw) form, where the
+        lower jaw is detached and reconnected with cords. In terms of
         durability, a single piece of wood would be superior. Today, the cords
         are tied tightly so the jaw does not move, but this negates the purpose
         of splitting the jaw in the first place. The function of a
@@ -305,7 +305,7 @@ permalink: /about-okina/
       </p>
       <p>
         Furthermore, consider the exchange between Okina and the jiutai that
-        occurs just before the <em>Okina-no-mai</em> in the current play:
+        occurs just before the <em>Okina no mai</em> in the current play:
       </p>
       <table class="content-table--libretto">
         <tr class="content-table__row">

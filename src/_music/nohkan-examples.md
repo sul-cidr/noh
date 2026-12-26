@@ -155,7 +155,7 @@ third-level-menu-active: nohkan
           The following examples illustrate the distinct expressive inflection
           given to basic patterns in different contexts. The
           <em>naka no takane</em>, <em>takane mi kusari</em>, and
-          <em>Tome no te</em> patterns are first heard in their ‘generic’ form,
+          <em>tome no te</em> patterns are first heard in their ‘generic’ form,
           and then performed in <em>kuse</em> of <em>Kokaji</em>, involving a
           male deity, and in <em>kuse</em> of <em>Hashitomi</em>, showcasing a
           young maiden. The stronger attack and faster speed of the former,
@@ -258,14 +258,14 @@ third-level-menu-active: nohkan
           <em>shōdan</em> or play.
         </p>
         <p>
-          <em>Hashitomi</em>'s <em>Tome no te</em> slightly differs from the
+          <em>Hashitomi</em>'s <em>tome no te</em> slightly differs from the
           'generic' pattern, since the bright last '<em>ri </em>' of the first
           line is not played. This is shown in the video with parenthesis
-          '(ri)'. In <em>Hashitomi</em> the <em>Tome no te</em> pattern leads to
+          '(ri)'. In <em>Hashitomi</em> the <em>tome no te</em> pattern leads to
           the high and shrilling <em>hishigi</em> pattern, not included in this
           video. Thus, one could stipulate that it is to save the higher range
           for that last pattern, that the '<em>ri</em> ' is left out in the
-          <em>Tome no te's</em> first line.
+          <em>tome no te's</em> first line.
         </p>
 
         <div class="tabs-container">

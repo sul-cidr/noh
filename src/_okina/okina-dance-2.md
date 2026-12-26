@@ -1,5 +1,5 @@
 ---
-title: Okina-no-mai
+title: Okina no mai
 play: Okina
 layout: section
 ---

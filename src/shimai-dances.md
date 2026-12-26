@@ -1189,7 +1189,7 @@ permalink: /shimai-dances/
               <td class="shimai-table__column">8. Go to Square 3</td>
             </tr>
             <tr class="shimai-table__row">
-              <td class="shimai-table__column">Ama-no-mura-kumo tomo</td>
+              <td class="shimai-table__column">Ama no mura-kumo tomo</td>
               <td class="shimai-table__column">
                 "Clustering Clouds of Heaven"
               </td>
