@@ -983,7 +983,7 @@ permalink: /text-kokaji/
 
           <tr class="content-table__row--header">
             <td id="Noriji-1" class="content-table__column">
-              Waki Waits: Noriji-1
+              Waki Waits: Noriji 1
             </td>
             <td class="content-table__column"></td>
           </tr>

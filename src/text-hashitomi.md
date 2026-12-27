@@ -88,7 +88,7 @@ permalink: /text-hashitomi/
 
           <tr class="content-table__row--header">
             <td id="Kakaru-1" class="content-table__column">
-              Waki Enters: Kakaru-1
+              Waki Enters: Kakaru 1
             </td>
             <td class="content-table__column"></td>
           </tr>
@@ -298,7 +298,7 @@ permalink: /text-hashitomi/
 
           <tr class="content-table__row--header">
             <td id="Kakaru-2" class="content-table__column">
-              Shite Exits: Kakaru-2
+              Shite Exits: Kakaru 2
             </td>
             <td class="content-table__column"></td>
           </tr>
@@ -382,7 +382,7 @@ permalink: /text-hashitomi/
 
           <tr class="content-table__row--header">
             <td id="Shite-exits" class="content-table__column">
-              Shite Exits: Ageuta-1
+              Shite Exits: Ageuta 1
             </td>
             <td class="content-table__column"></td>
           </tr>

@@ -1,5 +1,5 @@
 ---
-title: Watari-byōshi
+title: Watari byōshi
 play: Okina
 layout: section
 ---

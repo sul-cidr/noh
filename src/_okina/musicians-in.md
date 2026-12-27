@@ -1,5 +1,5 @@
 ---
-title: Okina-watari
+title: Okina watari
 play: Okina
 layout: section
 ---
