@@ -175,3 +175,26 @@
 .cell--percussion-yowt {
   background-image: url("./images/note-yowt.svg");
 }
+
+///////////////////////////////////////////////////////////////
+// two-image cells drawn on a taller canvas (17–18px, because of
+// the long-stemmed pu/ko or the tall chu sign): enlarge them so
+// their parts match the size of the same signs in other cells
+///////////////////////////////////////////////////////////////
+
+.cell--percussion-bcpu,
+.cell--percussion-btko,
+.cell--percussion-hopu,
+.cell--percussion-iyapu,
+.cell--percussion-iyapu-1,
+.cell--percussion-iyawt,
+.cell--percussion-puwc,
+.cell--percussion-wcpu,
+.cell--percussion-wtko,
+.cell--percussion-yopu {
+  background-size: auto 20px;
+}
+.cell--percussion-hoch,
+.cell--percussion-yoch {
+  background-size: auto 19px;
+}
