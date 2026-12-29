@@ -677,7 +677,7 @@ permalink: /text-okina/
           </tr>
           <tr class="content-table__row--header">
             <td id="furyu-performs" class="content-table__column">
-              Furyū Performs: Noriji 2
+              Furyū Perform: Noriji 2
             </td>
             <td class="content-table__column"></td>
           </tr>
