@@ -1,4 +1,32 @@
 section.tabbed-narrative {
+  // Links to Elements pages in the Aspects tab: text color, underline only
+  &#Aspects a[href^="/music/"],
+  &#Aspects a[href^="/staging/"],
+  &#Aspects a[href^="/form/"],
+  &#Aspects a[href^="/movement/"],
+  &#Aspects a[href^="/IoI/"],
+  &#Aspects a[href^="/about-movement/"],
+  &#Aspects a[href^="/actors/"],
+  &#Aspects a[href^="/text/"],
+  &#Aspects a[href^="/catalog-of-shodan/"],
+  &#aspects a[href^="/music/"],
+  &#aspects a[href^="/staging/"],
+  &#aspects a[href^="/form/"],
+  &#aspects a[href^="/movement/"],
+  &#aspects a[href^="/IoI/"],
+  &#aspects a[href^="/about-movement/"],
+  &#aspects a[href^="/actors/"],
+  &#aspects a[href^="/text/"],
+  &#aspects a[href^="/catalog-of-shodan/"] {
+    color: inherit;
+    text-underline-offset: 0.15em;
+    text-decoration-thickness: 1px;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
+
   padding: 1rem 0;
 
   p {
