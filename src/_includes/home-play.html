@@ -2,7 +2,11 @@
   <div
     class="home-play__image"
     style="background-image: url({{ include.image }})"
-  ></div>
+  >
+    {% if include.credit %}
+    <span class="home-play__credit">{{ include.credit }}</span>
+    {% endif %}
+  </div>
   <div class="home-play__content">
     <h3 class="home-play__title">{{ include.title }}</h3>
     <p class="home-play__description">{{ include.description }}</p>

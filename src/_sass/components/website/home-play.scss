@@ -19,6 +19,7 @@ $card-menu-large-element-size-desktop: 8.75rem;
 }
 
 .home-play__image {
+  position: relative;
   background-position: 50% 50%;
   background-size: cover;
   flex-shrink: 0;
@@ -30,7 +31,20 @@ $card-menu-large-element-size-desktop: 8.75rem;
   }
   @media #{$desktop-up} {
     padding-top: 0;
+    aspect-ratio: 3 / 2;
   }
+}
+
+.home-play__credit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.625rem;
+  line-height: 1.3;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.45);
 }
 
 .home-play__content {

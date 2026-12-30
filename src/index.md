@@ -66,8 +66,8 @@ layout: home
 
     {% assign sorted_plays = site.plays | sort: "order" %} {% for play in
     sorted_plays %} {% unless play.url contains "/narratives/" %} {% include
-    home-play.html link=play.url image=play.image title=play.title
-    description=play.description link-text=play.link-text
+    home-play.html link=play.url image=play.image credit=play.image-credit
+    title=play.title description=play.description link-text=play.link-text
     link-catalog=play.link-catalog name-catalog=play.name-catalog %} {% if
     play.title == "Kokaji" %}
     <div class="conclusion-separator"></div>
