@@ -35,6 +35,7 @@
 
 .cell__character--jiutai,
 .cell__character--aikyogen,
+.cell__character--aikyōgen,
 .cell__character--shite,
 .cell__character--shitezure,
 .cell__character--waki,
@@ -44,6 +45,7 @@
 .cell__character--okina,
 .cell__character--senzai,
 .cell__character--sanbaso,
+.cell__character--sanbasō,
 .cell__character--shite-shitezure,
 .cell__character--waki-wakizure,
 .cell__character--pine-bamboo {
@@ -58,7 +60,8 @@
 .cell__character--jiutai {
   @include character-overlay($color-character-jiutai);
 }
-.cell__character--aikyogen {
+.cell__character--aikyogen,
+.cell__character--aikyōgen {
   @include character-overlay($color-character-aikyogen);
 }
 .cell__character--shite {
@@ -85,7 +88,8 @@
 .cell__character--senzai {
   @include character-overlay($color-character-senzai);
 }
-.cell__character--sanbaso {
+.cell__character--sanbaso,
+.cell__character--sanbasō {
   @include character-overlay($color-character-sanbaso);
 }
 .cell__character--shite-shitezure {
