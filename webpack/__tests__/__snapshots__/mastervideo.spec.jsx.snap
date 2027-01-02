@@ -8,7 +8,12 @@ exports[`<MasterVideo> renders as expected 1`] = `
   updateCurrentTime={null}
   videoUrl=""
 >
-  <div>
+  <div
+    className="master-video"
+    onMouseLeave={[Function]}
+    onMouseMove={[Function]}
+    onTouchStart={[Function]}
+  >
     <video
       controls={true}
       controlsList="nodownload"

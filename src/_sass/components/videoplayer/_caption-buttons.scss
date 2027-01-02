@@ -1,0 +1,122 @@
+// Caption selector overlaid on the top-left of the main video. It replaces
+// the browser's own captions menu, which Chrome cuts off on small videos and
+// Safari collapses into a single "English" entry. It shows for a few seconds
+// when the page loads, then reappears while the mouse moves over the video
+// and fades again once the mouse rests.
+.caption-buttons {
+  align-items: center;
+  background-color: $green;
+  border-radius: 0 0 0.125rem 0.125rem;
+  display: flex;
+  gap: 0.25rem;
+  left: 50%;
+  opacity: 0;
+  padding: 0.3125rem 0.625rem;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  transform: translateX(-50%);
+  transition: opacity 0.6s ease;
+  user-select: none;
+  z-index: 2;
+}
+
+.caption-buttons--visible,
+.caption-buttons:focus-within {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+// Same type as the "To Shōdan in Okina" link above the section video.
+.caption-buttons__title {
+  @include text(tn);
+  @include uppercase();
+  color: $white;
+  margin-right: 0.25rem;
+}
+
+// Same shape and type as the Filters and Previous/Next Shōdan buttons,
+// but a clearly visible grey that brightens to white on roll-over.
+$caption-button-grey: #d2d2d2;
+
+.caption-buttons__button,
+.caption-buttons__menu-item {
+  background-color: $caption-button-grey;
+  border: 0;
+  border-radius: 0.125rem;
+  color: $green;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: $fw-semibold;
+  padding: 0.25rem 0.625rem;
+
+  @include text(xxs);
+  @include uppercase();
+
+  &:hover {
+    background-color: $white;
+  }
+
+  &:focus-visible {
+    outline: 1px solid $white;
+    outline-offset: 1px;
+  }
+}
+
+.caption-buttons__button--active,
+.caption-buttons__button--active:hover,
+.caption-buttons__menu-item--active,
+.caption-buttons__menu-item--active:hover {
+  background-color: $red;
+  color: $white;
+}
+
+// All caption buttons share one height; the two icon buttons (off and
+// "+") share one width, and the two language buttons share another.
+.caption-buttons__button {
+  align-items: center;
+  display: inline-flex;
+  height: 1.5rem;
+  justify-content: center;
+  padding: 0;
+}
+
+.caption-buttons__button--icon {
+  width: 1.75rem;
+}
+
+.caption-buttons__button--language {
+  width: 2.75rem;
+}
+
+.caption-buttons__icon {
+  height: 0.625rem;
+  width: 0.625rem;
+
+  line {
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-width: 1.75;
+  }
+}
+
+.caption-buttons__more {
+  position: relative;
+}
+
+.caption-buttons__menu {
+  background-color: $green;
+  border-radius: 0.125rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  left: -0.25rem;
+  padding: 0.25rem;
+  position: absolute;
+  top: calc(100% + 0.3125rem);
+}
+
+.caption-buttons__menu-item {
+  text-align: left;
+  white-space: nowrap;
+}
